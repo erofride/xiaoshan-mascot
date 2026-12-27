@@ -1,0 +1,12 @@
+{
+  "name": "xiaoshan-mascot",
+  "version": "1.0.0",
+  "private": true,
+  "author": "ero fride",
+  "dependencies": {
+    "sharp": "0.35.6"
+  },
+  "scripts": {
+    "build": "node build.cjs"
+  }
+}
